@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>从 Transformer 到 MoE 与 MoT</title>
+  <meta name="description" content="从 Transformer 到 MoE 与 MoT：深度学习架构演进快速入门在线阅读站" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --line: #d8dee8;
+      --accent: #4f46e5;
+      --accent-2: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    a { color: inherit; }
+    .hero { padding: 32px 24px 18px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, rgba(79, 70, 229, 0.08), rgba(15, 118, 110, 0.03)), var(--panel); }
+    .wrap { max-width: 1320px; margin: 0 auto; }
+    .eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    h1 { margin: 0; font-size: 34px; line-height: 1.15; }
+    .lead { max-width: 980px; margin: 14px 0 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; background: #fff; color: var(--text); font-weight: 600; }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+    .meta div { padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255,255,255,.9); }
+    .meta strong { display: block; font-size: 14px; margin-bottom: 6px; }
+    .meta span { color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .viewer-shell { padding: 16px 24px 24px; }
+    .viewer { width: 100%; height: min(1120px, calc(100vh - 290px)); min-height: 700px; border: 1px solid var(--line); border-radius: 12px; background: #fff; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .note { margin-top: 14px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    @media (max-width: 900px) { .meta { grid-template-columns: 1fr; } h1 { font-size: 28px; } .viewer { height: calc(100vh - 360px); min-height: 560px; } }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Online Reading</div>
+      <h1>从 Transformer 到 MoE 与 MoT：深度学习架构演进快速入门</h1>
+      <p class="lead">
+        这是一部按时间线梳理深度学习架构演进的中文入门书，从早期深度学习与 Transformer，
+        一路讲到 Scaling Law、MoE 混合专家、路由机制、专家分化、通信成本，以及 MoT 相关新方向。
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="./transformer_moe_mot.pdf" target="_blank" rel="noreferrer">打开 PDF</a>
+        <a class="btn" href="./README.md" target="_blank" rel="noreferrer">查看说明</a>
+      </div>
+      <div class="meta">
+        <div><strong>书名</strong><span>《从 Transformer 到 MoE 与 MoT：深度学习架构演进快速入门》</span></div>
+        <div><strong>内容规模</strong><span>203 页，覆盖 Transformer、MoE 与 MoT 主线</span></div>
+        <div><strong>阅读方式</strong><span>GitHub Pages 在线阅读 + PDF 原文下载</span></div>
+      </div>
+    </div>
+  </section>
+  <main class="viewer-shell">
+    <div class="wrap">
+      <div class="viewer" aria-label="PDF reader">
+        <iframe src="./transformer_moe_mot.pdf#view=FitH&toolbar=1&navpanes=1"></iframe>
+      </div>
+      <p class="note">如果浏览器内嵌 PDF 查看器不可用，可直接用上方“打开 PDF”进入原文件。</p>
+    </div>
+  </main>
+</body>
+</html>
+
